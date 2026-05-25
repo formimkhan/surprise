@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For My Love 💖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+/* =========================
+   PERFECT HANDWRITTEN FONT
+========================= */
+
+body,
+button,
+input,
+textarea,
+.letter,
+.card,
+.message,
+.memory-title,
+.letter-title,
+.final-msg,
+.card h3,
+.card p{
+
+    font-family:'Kalam' !important;
+
+    font-weight:700;
+
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+
+    text-rendering:optimizeLegibility;
+
+    letter-spacing:0.2px;
+}
+
+html{
+  -webkit-text-size-adjust:100%;
+}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+  min-height:100vh;
+  overflow-x:hidden;
+  color:#c2185b;
+}
+
+/* floating hearts */
+
+.hearts{
+  position:fixed;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  z-index:-1;
+}
+
+.hearts span{
+  position:absolute;
+  display:block;
+  bottom:-100px;
+  animation:float 10s linear infinite;
+  color:#ff4d88;
+  font-size:20px;
+  opacity:0.6;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0) rotate(0deg);
+    opacity:0;
+  }
+  20%{
+    opacity:0.7;
+  }
+  100%{
+    transform:translateY(-120vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* home */
+
+.home{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  padding:20px;
+}
+
+.home h1{
+  font-size:3rem;
+  margin-bottom:15px;
+font-family:'Kalam';
+  color:#ff2d75;
+}
+
+.home p{
+  margin-bottom:40px;
+  color:#a9446a;
+}
+
+.btn-group{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.btn{
+  border:none;
+  padding:18px 35px;
+  border-radius:18px;
+  font-size:1.1rem;
+  cursor:pointer;
+  background:white;
+  color:#ff2d75;
+  font-weight:600;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  transition:0.3s;
+  position:relative;
+}
+
+.btn:hover{
+  transform:translateY(-5px) scale(1.05);
+}
+
+.locked{
+  opacity:0.6;
+}
+
+.lock{
+  margin-left:8px;
+}
+
+/* pages */
+
+.page{
+  display:none;
+  min-height:100vh;
+  padding:40px 20px;
+  animation:fade 0.5s ease;
+}
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.back{
+  background:#ff4d88;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:10px;
+  cursor:pointer;
+  margin-bottom:30px;
+}
+
+/* =========================
+   SURPRISE 1
+========================= */
+
+.s1-container{
+  max-width:1000px;
+  margin:auto;
+  text-align:center;
+  padding:20px;
+}
+
+.s1-title{
+  font-size:3rem;
+  margin-bottom:40px;
+font-family:'Kalam';
+  color:#ff2d75;
+}
+
+/* =========================
+   MAIN ROSE LAYOUT
+========================= */
+
+.rose-layout{
+  position:relative;
+  width:700px;
+  height:550px;
+  margin:auto;
+}
+
+/* =========================
+   CENTER ROSE
+========================= */
+
+.center-rose{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+/* =========================
+   ROSE FRAME
+========================= */
+
+/* =========================
+   ROSE FRAME
+========================= */
+
+.rose-frame{
+
+  --s: 20px;
+
+  width:320px;
+  aspect-ratio:1;
+
+  padding:var(--s);
+  border:var(--s) solid transparent;
+  box-sizing:border-box;
+
+  background:#7e052b;
+
+  border-radius:calc(3.5 * var(--s));
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  position:relative;
+
+  box-shadow:0 12px 30px rgba(255,92,124,0.18);
+
+  animation:pulse 2.5s infinite;
+
+  /* WAVY BORDER */
+
+  -webkit-mask:
+    radial-gradient(calc(1.414 * var(--s)),#000 calc(100% - 1px),transparent),
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(calc(1.414 * var(--s)),transparent 100%,#000 calc(100% + 1px))
+    var(--s) var(--s) padding-box;
+
+  -webkit-mask-size:
+    calc(var(--s) * 4) calc(var(--s) * 4);
+
+          mask:
+    radial-gradient(calc(1.414 * var(--s)),#000 calc(100% - 1px),transparent),
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(calc(1.414 * var(--s)),transparent 100%,#000 calc(100% + 1px))
+    var(--s) var(--s) padding-box;
+
+          mask-size:
+    calc(var(--s) * 4) calc(var(--s) * 4);
+}
+
+/* ROSE IMAGE */
+
+.rose-frame img{
+  width:230px;
+  object-fit:contain;
+  border-radius:25px;
+  z-index:2;
+}
+
+/* ANIMATION */
+
+@keyframes pulse{
+
+  0%,100%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.03);
+  }
+
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:900px){
+
+  .rose-frame{
+    width:250px;
+    --s:15.8px;
+  }
+
+  .rose-frame img{
+    width:180px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .rose-frame{
+    width:190px;
+    --s:15.6px;
+  }
+
+  .rose-frame img{
+    width:135px;
+  }
+
+}
+
+/* ROSE IMAGE */
+
+.rose-frame img{
+  width:240px;
+  object-fit:contain;
+  z-index:2;
+  filter:drop-shadow(0 10px 12px rgba(0,0,0,0.12));
+}
+
+/* =========================
+   LOVE NOTES
+========================= */
+
+.message{
+  position:absolute;
+  width:220px;
+  background:white;
+  padding:18px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  color:#c2185b;
+font-family:'Kalam';
+  font-weight:600;
+  line-height:1.6;
+  font-size:1rem;
+  text-align:center;
+}
+
+.message::after{
+  content:"💕";
+  position:absolute;
+  bottom:-14px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:18px;
+}
+
+/* NOTE POSITIONS */
+
+.top-left{
+  top:20px;
+  left:0;
+}
+
+.top-right{
+  top:20px;
+  right:0;
+}
+
+.bottom-left{
+  bottom:40px;
+  left:0;
+}
+
+.bottom-right{
+  bottom:40px;
+  right:0;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes pulse{
+
+  0%,100%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.03);
+  }
+
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:900px){
+
+  .rose-layout{
+    width:100%;
+    max-width:600px;
+    height:500px;
+  }
+
+  .rose-frame{
+    width:250px;
+    height:250px;
+  }
+
+  .rose-frame img{
+    width:185px;
+  }
+
+  .message{
+    width:180px;
+    font-size:0.9rem;
+    padding:15px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .s1-title{
+    font-size:2rem;
+    margin-bottom:20px;
+  }
+
+  .rose-layout{
+    width:100%;
+    height:430px;
+  }
+
+  .rose-frame{
+    width:185px;
+    height:185px;
+    border-radius:25px;
+  }
+
+  .rose-frame::before{
+    border-radius:25px;
+  }
+
+  .rose-frame img{
+    width:135px;
+  }
+
+  .message{
+    width:135px;
+    padding:10px;
+    font-size:0.72rem;
+    border-radius:15px;
+    line-height:1.4;
+  }
+
+  .top-left{
+    top:10px;
+    left:0;
+  }
+
+  .top-right{
+    top:10px;
+    right:0;
+  }
+
+  .bottom-left{
+    bottom:20px;
+    left:0;
+  }
+
+  .bottom-right{
+    bottom:20px;
+    right:0;
+  }
+
+}
+/* =========================
+   EXACT INSTAGRAM LETTER STYLE
+========================= */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#page2{
+    min-height: 100vh;
+    width: 100%;
+
+
+    padding: 100px 20px 50px;
+
+    background: #ffd9ea;
+    overflow-x: hidden;
+}
+
+/* CENTER FIX */
+.letter-card{
+    width: 100%;
+    max-width: 820px;
+    margin: auto;
+    position: relative;
+}
+
+/* TITLE */
+.letter-title{
+font-family:'Kalam';
+    color: #e53935;
+
+    font-size: clamp(28px, 4vw, 56px);
+    font-weight: 700;
+
+    margin-bottom: 8px;
+    margin-left: 8px;
+
+    letter-spacing: 1px;
+}
+
+/* LETTER PAPER */
+.letter{
+    position: relative;
+
+font-family:'Kalam';
+    font-size: clamp(18px, 2.3vw, 34px);
+    font-weight: 700;
+
+    line-height: 1.75;
+    letter-spacing: 0.3px;
+
+    color: #111;
+
+    padding: clamp(24px, 4vw, 45px);
+
+    border-radius: 8px;
+
+    background-color: #fff7c9;
+
+    background-image:
+        repeating-linear-gradient(
+            to bottom,
+            transparent 0px,
+            transparent 38px,
+            rgba(0,0,0,0.12) 39px
+        );
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.18);
+
+    transform: rotate(-1deg);
+}
+span{
+    color: #c22522;
+    font-weight: 700;
+}
+
+/* RED LEFT LINE */
+.letter::before{
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 58px;
+
+    width: 3px;
+    height: 100%;
+
+    background: rgba(255,0,0,0.28);
+}
+
+/* HANDWRITTEN RED WORD STYLE */
+.letter b,
+.letter strong,
+.red{
+    color: #e53935;
+    font-weight: 700;
+}
+
+/* HEARTS */
+.letter::after{
+    content: "💖";
+
+    position: absolute;
+
+    bottom: 10px;
+    left: 12px;
+
+    font-size: 26px;
+}
+
+/* BACK BUTTON */
+.back{
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    border: none;
+    outline: none;
+
+    background: white;
+    color: #111;
+
+    padding: 12px 20px;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+
+    z-index: 999;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media(max-width: 900px){
+
+    #page2{
+        padding: 90px 14px 30px;
+        align-items: flex-start;
+    }
+
+    .letter{
+        transform: rotate(0deg);
+
+        font-size: 21px;
+
+        line-height: 1.85;
+
+        padding: 28px 20px;
+
+        background-image:
+            repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 33px,
+                rgba(0,0,0,0.12) 34px
+            );
+    }
+
+    .letter::before{
+        left: 36px;
+        width: 2px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media(max-width: 768px){
+
+    .letter-title{
+        font-size: 30px;
+        margin-left: 2px;
+    }
+
+    .letter{
+        font-size: 18px;
+
+        line-height: 1.9;
+
+        padding: 24px 16px;
+
+        border-radius: 6px;
+
+        background-image:
+            repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 30px,
+                rgba(0,0,0,0.11) 31px
+            );
+    }
+
+    .letter::before{
+        left: 26px;
+    }
+
+    .back{
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+}
+
+/* surprise 3 */
+
+/* =========================
+   MATCHING MEMORY PAGE DESIGN
+========================= */
+
+
+#page3{
+    min-height: 100vh;
+    width: 100%;
+
+    padding: 100px 20px 50px;
+
+    background: #ffd9ea;
+    overflow-x: hidden;
+}
+
+/* MAIN BOX */
+.memory-box{
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TITLE */
+.memory-title{
+font-family:'Kalam';
+    color: #e53935;
+
+    font-size: clamp(30px, 4vw, 58px);
+    font-weight: 700;
+
+    margin-bottom: 30px;
+    margin-left: 6px;
+
+    letter-spacing: 1px;
+}
+
+/* GRID */
+.timeline{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+/* CARD */
+.card{
+    position: relative;
+
+    background-color: #fff7c9;
+
+    background-image:
+        repeating-linear-gradient(
+            to bottom,
+            transparent 0px,
+            transparent 38px,
+            rgba(0,0,0,0.12) 39px
+        );
+
+    padding: 35px 30px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.16);
+
+    transform: rotate(-1deg);
+
+    transition: 0.3s ease;
+
+    overflow: hidden;
+}
+
+/* RANDOM NOTE FEEL */
+.card:nth-child(even){
+    transform: rotate(1deg);
+}
+
+/* RED LEFT LINE */
+.card::before{
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 55px;
+
+    width: 3px;
+    height: 100%;
+
+    background: rgba(255,0,0,0.25);
+}
+
+/* CARD TITLE */
+.card h3{
+font-family:'Kalam';
+    color: #e53935;
+
+    font-size: clamp(24px, 3vw, 40px);
+    font-weight: 700;
+
+    margin-bottom: 14px;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* CARD TEXT */
+.card p{
+font-family:'Kalam';
+    color: #111;
+
+    font-size: clamp(18px, 2vw, 28px);
+    font-weight: 700;
+
+    line-height: 1.8;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* HEART DECORATION */
+.card::after{
+    content: "💖";
+
+    position: absolute;
+
+    bottom: 10px;
+    right: 14px;
+
+    font-size: 24px;
+}
+
+/* FINAL MESSAGE */
+.final-msg{
+    margin-top: 35px;
+
+font-family:'Kalam';
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 700;
+
+    color: #e53935;
+
+    text-align: center;
+}
+
+/* BACK BUTTON */
+.back{
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    border: none;
+    outline: none;
+
+    background: white;
+    color: #111;
+
+    padding: 12px 20px;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+
+    z-index: 999;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media(max-width: 900px){
+
+    #page3{
+        padding: 90px 16px 40px;
+        align-items: flex-start;
+    }
+
+    .timeline{
+        grid-template-columns: 1fr;
+    }
+
+    .card{
+        transform: rotate(0deg) !important;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media(max-width: 768px){
+
+    .memory-title{
+        margin-bottom: 20px;
+    }
+
+    .card{
+        padding: 26px 18px;
+
+        background-image:
+            repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 32px,
+                rgba(0,0,0,0.11) 33px
+            );
+    }
+
+    .card::before{
+        left: 32px;
+        width: 2px;
+    }
+
+    .card h3{
+        margin-bottom: 10px;
+    }
+
+    .card p{
+        line-height: 1.7;
+    }
+
+    .final-msg{
+        margin-top: 25px;
+    }
+
+    .back{
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+}
+/* =========================
+   PERFECT MOBILE FIX
+========================= */
+
+@media(max-width:900px){
+
+  #page2,
+  #page3{
+    padding:90px 18px 40px;
+    align-items:flex-start;
+  }
+
+  .timeline{
+    grid-template-columns:1fr;
+  }
+
+  .letter,
+  .card{
+    transform:none !important;
+  }
+
+  .letter-title,
+  .memory-title{
+    font-size:42px;
+  }
+
+  .letter{
+    font-size:24px;
+    line-height:1.8;
+  }
+
+  .card h3{
+    font-size:30px;
+  }
+
+  .card p{
+    font-size:21px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .letter-title,
+  .memory-title{
+    font-size:30px;
+    line-height:1.2;
+  }
+
+  .letter{
+    font-size:18px;
+    line-height:1.9;
+
+    padding:24px 16px;
+  }
+
+  .letter::before{
+    left:24px;
+  }
+
+  .card{
+    padding:22px 16px;
+  }
+
+  .card::before{
+    left:24px;
+  }
+
+  .card h3{
+    font-size:24px;
+  }
+
+  .card p{
+    font-size:17px;
+  }
+
+  .final-msg{
+    font-size:25px;
+  }
+
+}
+/* =========================
+   PAGE SYSTEM FIX
+========================= */
+
+.page{
+  display:none;
+}
+
+.page.active{
+  display:flex;
+}
+
+#home{
+  display:flex;
+}
+</style>
+</head>
+<body>
+
+<!-- floating hearts -->
+<div class="hearts" id="hearts"></div>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+  <h1>For My Love, Mim 💖</h1>
+  <p>A little surprises just for you, my blue love ✨</p>
+
+  <div class="btn-group">
+    <button class="btn" onclick="openSurprise(1)">
+      Surprise 1 🎁
+    </button>
+
+    <button class="btn locked" id="btn2" onclick="openSurprise(2)">
+      Surprise 2 🔒
+    </button>
+
+    <button class="btn locked" id="btn3" onclick="openSurprise(3)">
+      Surprise 3 🔒
+    </button>
+  </div>
+
+</section>
+<!-- SURPRISE 1 -->
+<section class="page" id="page1">
+
+  <button class="back" onclick="goHome()">⬅ Back</button>
+
+  <div class="s1-container">
+
+    <h1 class="s1-title">A Rose Bouquet For You, Blue 🌹</h1>
+
+    <div class="rose-layout">
+
+      <!-- TOP LEFT NOTE -->
+      <div class="message top-left">
+        I will always choose you no matter what 💕
+      </div>
+
+      <!-- TOP RIGHT NOTE -->
+      <div class="message top-right">
+        You're my favorite person in this world 🥺
+      </div>
+
+      <!-- BOTTOM LEFT NOTE -->
+      <div class="message bottom-left">
+        Your smile makes my whole day brighter ☀️
+      </div>
+
+      <!-- BOTTOM RIGHT NOTE -->
+      <div class="message bottom-right">
+        Forever isn't enough with you ❤️
+      </div>
+
+      <!-- CENTER ROSE -->
+      <div class="center-rose">
+
+        <div class="rose-frame">
+
+          <img class="wavy-box"
+            src="https://img.freepik.com/premium-vector/bouquet-roses-elegant-bouquet-red-roses-wrapped-pink-paper-with-decorative-ribbon-bow_985938-2079.jpg?semt=ais_hybrid&w=740&q=80"
+          >
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SURPRISE 2 -->
+<section class="page" id="page2">
+
+  <button class="back" onclick="goHome()">⬅ Back</button>
+
+  <div class="letter-card">
+
+    <h1 class="letter-title">A Letter From My Heart 💌</h1>
+
+    <div class="letter">
+
+      <span>To My Love, Mim</span><br><br>
+        prothomei boli <span>I Love You</span>
+      So, tumi amar life e ekta blessing. tumi amar life e ashar por theke amar complicated life onek easy hoye gese. tumi ekta light er moto kaj korteso amar life e, and amar kache tumi onek <span>important and Special</span>. <br><br>
+      Even the smallest conversation with you becomes my favorite part of the day.
+      I honestly don't know how you do it, but you make life softer, warmer, and happier.<br><br>
+
+      Thank you for <span>staying, caring, understanding, and loving me</span> the way you do.
+      I appreciate <span>every smile, every laugh, every efforts, every little moment</span> we share together.<br><br>
+
+      If I had to choose again in every lifetime,
+      I would still choose you.
+      Again and again and again and <span>I love you in every Universe</span>💖<br><br>
+
+      No matter what happens,
+      <span>I promise to always stay with you,
+      support you, care for you, and love you with all my heart.</span>
+      and remind you how special you are to me.<br><br> I hope this letter brings a smile to your face and warmth to your heart, just like you do to mine every day. <br><br>
+
+      <span>Yours forever ❤️</span> <br>
+        Sujon the Kyrox😜
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SURPRISE 3 -->
+<section class="page" id="page3">
+
+  <button class="back" onclick="goHome()">⬅ Back</button>
+
+  <div class="memory-box">
+
+    <h1 class="memory-title">Reasons Why I Love You ✨</h1>
+
+    <div class="timeline">
+
+      <div class="card">
+        <h3>Your Smile 😊</h3>
+        <p>It fixes my mood instantly and makes everything feel okay.</p>
+      </div>
+
+      <div class="card">
+        <h3>Your Voice 🎶</h3>
+        <p>Even hearing you for one minute makes my whole day better.</p>
+      </div>
+
+      <div class="card">
+        <h3>Your Heart 💕</h3>
+        <p>You care so deeply and love so genuinely.</p>
+      </div>
+      <div class="card">
+        <h3>Your eyes 👀</h3>
+        <p>Your eyes tells me that how much you love me.😇</p>
+      </div>
+      <div class="card">
+        <h3>Your efforts 🥹</h3>
+        <p>Your those efforts are sooo gooooodd.</p>
+      </div>
+
+      <div class="card">
+        <h3>Us 🌍</h3>
+        <p>No matter where life goes, I will always love you❤️.</p>
+      </div>
+
+    </div>
+
+    <div class="final-msg">
+      Bolte gele poira sesh korte parba na apatot eigula rakho😭 💖
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+    /* =========================
+   FLOATING HEARTS
+========================= */
+
+const hearts = document.getElementById('hearts');
+
+for(let i = 0; i < 30; i++){
+
+  let heart = document.createElement('span');
+
+  heart.innerHTML = '❤';
+
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+  heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+
+  hearts.appendChild(heart);
+}
+
+/* =========================
+   HIDE ALL PAGES FIRST
+========================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  document.getElementById('home').style.display = 'flex';
+
+  document.querySelectorAll('.page').forEach(page => {
+    page.style.display = 'none';
+  });
+
+});
+
+/* =========================
+   PAGE LOGIC
+========================= */
+
+let unlocked2 = false;
+let unlocked3 = false;
+
+function openSurprise(num){
+
+  if(num === 2 && !unlocked2){
+    alert("Etto lobhi kn tumi? serially dekho.😒");
+    return;
+  }
+
+  if(num === 3 && !unlocked3){
+    alert("Etto lobhi kn tumi? serially dekho.😒");
+    return;
+  }
+
+  /* HIDE HOME */
+  document.getElementById('home').style.display = 'none';
+
+  /* HIDE ALL PAGES */
+  document.querySelectorAll('.page').forEach(page => {
+    page.style.display = 'none';
+  });
+
+  /* SHOW CURRENT PAGE */
+  document.getElementById('page' + num).style.display = 'flex';
+
+  /* UNLOCK PAGE 2 */
+  if(num === 1){
+
+    unlocked2 = true;
+
+    const btn2 = document.getElementById('btn2');
+
+    btn2.innerHTML = 'Surprise 2 🎁';
+    btn2.classList.remove('locked');
+  }
+
+  /* UNLOCK PAGE 3 */
+  if(num === 2){
+
+    unlocked3 = true;
+
+    const btn3 = document.getElementById('btn3');
+
+    btn3.innerHTML = 'Surprise 3 🎁';
+    btn3.classList.remove('locked');
+  }
+}
+
+/* =========================
+   GO HOME
+========================= */
+
+function goHome(){
+
+  document.querySelectorAll('.page').forEach(page => {
+    page.style.display = 'none';
+  });
+
+  document.getElementById('home').style.display = 'flex';
+}
+</script>
+
+</body>
+</html>
